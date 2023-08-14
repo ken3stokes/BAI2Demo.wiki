@@ -1,6 +1,4 @@
-Welcome to the BAI2Demo Wiki!
-
-# BAI2 Demo Wiki
+# Welcome to the BAI2Demo Wiki!
 
 ## Table of Contents
 ### [BAI2 File Generation Prompt](#BAI2-File-Generation-Prompt) 
